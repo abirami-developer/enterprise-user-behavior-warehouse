@@ -1,0 +1,12 @@
+venv/
+airflow_env/
+logs/
+__pycache__/
+*.db
+*.log
+
+# ignore large raw data
+data/raw/*.jsonl
+
+# keep only sample
+!data/raw/train_sample.jsonl
