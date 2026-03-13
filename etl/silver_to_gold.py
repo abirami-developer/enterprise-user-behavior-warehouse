@@ -5,7 +5,7 @@ def run():
     conn = pyodbc.connect(
         "DRIVER={ODBC Driver 17 for SQL Server};"
         "SERVER=localhost\\SQLEXPRESS;"
-        "DATABASE=DataWarehouse;"
+        "DATABASE=otto_dw;"
         "Trusted_Connection=yes;"
     )
     cursor = conn.cursor()

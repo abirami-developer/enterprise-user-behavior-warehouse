@@ -7,7 +7,7 @@ def run():
     conn = pyodbc.connect(
     "DRIVER={ODBC Driver 17 for SQL Server};"
     "SERVER=172.27.16.1;"
-    "DATABASE=DataWarehouse;"
+    "DATABASE=otto_dw;"
     "UID=sa;"
     "PWD=Abis@123;"
     "TrustServerCertificate=yes;"
